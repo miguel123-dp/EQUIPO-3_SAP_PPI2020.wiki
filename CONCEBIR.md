@@ -4,7 +4,8 @@
 Identificación de los interesados
 Visión del Producto
 Validación con al menos 5 usuarios.
-(https://www.scrummanager.net/bok/images/thumb/0/0e/Historia_usuario_ejemplo_1.jpg/550px-Historia_usuario_ejemplo_1.jpg)
+
+https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.scrummanager.net%2Fbok%2Findex.php%2FHistoria_de_usuario&psig=AOvVaw3lEJlCYbKQaaMqWa936TbO&ust=1591219751036000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJC5ht6R5OkCFQAAAAAdAAAAABAD
 
 Pitch de Identificación del problema a resolver (22/Jun-26/Jun):
 
