@@ -3,7 +3,7 @@
 ## Declaración de la situación del problema
 
 ## Identificación de los interesados
-
+![](https://github.com/miguel123-dp/EQUIPO-3_SAP_PPI2020/blob/Documentacion/Colores.jpg?raw=true)
 ## Visión del Producto
 
 ## Validación con al menos 5 usuarios.
