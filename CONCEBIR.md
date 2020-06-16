@@ -1,5 +1,5 @@
 ## Título del proyecto
-#ENFERMERIA MOVIL
+# ENFERMERIA MOVIL
 ##  Diagrama de Espina de Pescado
 ![](https://github.com/miguel123-dp/EQUIPO-3_SAP_PPI2020/blob/master/WhatsApp%20Image%202020-06-16%20at%204.03.06%20PM.jpeg?raw=true)
 
@@ -12,3 +12,6 @@ Los interesados en la app la utilizaran  para  no tener que ir a un hospital par
 ![](https://github.com/miguel123-dp/EQUIPO-3_SAP_PPI2020/blob/Documentacion/WhatsApp%20Image%202020-06-16%20at%204.01.41%20PM.jpeg?raw=true)
 
 ## Validación con al menos 5 usuarios.
+Se utilizara una tabla similar a la siguiente
+
+![](https://github.com/miguel123-dp/EQUIPO-3_SAP_PPI2020/blob/master/Historia_usuario_ejemplo_1.jpg?raw=true)
