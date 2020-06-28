@@ -19,26 +19,4 @@ Se utilizara una tabla similar a la siguiente
 
 ![](https://github.com/miguel123-dp/EQUIPO-3_SAP_PPI2020/blob/master/Historia_usuario_ejemplo_1.jpg?raw=true)
 
-<table>
-  <tr>
-    <th>Hoy</th>
-    <th>Mañana</th>
-    <th>Viernes</th>
-  </tr>
-  <tr>
-    <td>Soleado</td>
-    <td>Mayormente soleado</td>
-    <td>Parcialmente nublado</td>
-  </tr>
-  <tr>
-    <td>19°C</td>
-    <td>17°C</td>
-    <td>12°C</td>
-  </tr>
-  <tr>
-    <td>E 13 km/h</td>
-    <td>E 11 km/h</td>
-    <td>S 16 km/h</td>
-  </tr>
-</table>
 
