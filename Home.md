@@ -8,8 +8,8 @@ interactuar o comunicarse con un médico por este dispositivo
 evitando algún virus. Se tiene la necesidad de aumentar el personal
 virtual para contestar a los usuarios que requieren de este servicio,
 produciendo altos costos operativos.
-# AUTORES
- ## MIGUEL TORRES FERREIRA
- ## YULI ANDREA CORREA VALLEJO
-##  MARIANA URIBE LÓPEZ
-## JUAN FERNANDO ARANGO TABORDA
+## AUTORES
+### MIGUEL TORRES FERREIRA
+### YULI ANDREA CORREA VALLEJO
+###  MARIANA URIBE LÓPEZ
+### JUAN FERNANDO ARANGO TABORDA
