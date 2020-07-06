@@ -25,8 +25,9 @@ Enfermeria movil será una aplicativo de apoyo reconocido por su amparo en tiemp
 ![](https://github.com/miguel123-dp/EQUIPO-3_SAP_PPI2020/blob/master/WhatsApp%20Image%202020-06-23%20at%201.49.44%20PM.jpeg?raw=true)
 
 ## Validación con al menos 5 usuarios.
-Se utilizara una tabla similar a la siguiente
 
-![](https://github.com/miguel123-dp/EQUIPO-3_SAP_PPI2020/blob/master/Historia_usuario_ejemplo_1.jpg?raw=true)
+![](https://github.com/miguel123-dp/EQUIPO-3_SAP_PPI2020/blob/master/WhatsApp%20Image%202020-07-06%20at%2012.18.17%20PM.jpeg?raw=true)
+
+
 
 
