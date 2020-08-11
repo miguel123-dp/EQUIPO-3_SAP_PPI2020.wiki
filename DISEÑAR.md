@@ -17,4 +17,7 @@ https://marvelapp.com/prototype/245c12j6/screen/70915008
 # FLUJO DE TAREAS #
 ![](https://github.com/miguel123-dp/EQUIPO-3_SAP_PPI2020/blob/master/WhatsApp%20Image%202020-08-11%20at%2010.08.24%20AM.jpeg?raw=true)
 
+# VALIDACIÓN USUARIOS #
+![](https://github.com/miguel123-dp/EQUIPO-3_SAP_PPI2020/blob/master/WhatsApp%20Image%202020-08-11%20at%202.56.39%20PM.jpeg?raw=true)
+
 
