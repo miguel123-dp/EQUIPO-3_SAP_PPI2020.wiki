@@ -1,6 +1,8 @@
 
 # PROTOTIPO DE BAJA FIDELIDAD #
 https://marvelapp.com/prototype/245c12j6/screen/70915008
+# PROTOTIPO DE ALTA FIDELIDAD #
+https://marvelapp.com/prototype/f04c7c4/screen/71922558
 
 # HISTORIA DE USUARIOS Y CRITERIOS #
 ![](https://github.com/miguel123-dp/EQUIPO-3_SAP_PPI2020/blob/master/WhatsApp%20Image%202020-07-28%20at%2011.38.29%20AM.jpeg?raw=true)
