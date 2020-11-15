@@ -14,21 +14,21 @@ Los interesados en la app la utilizaran  para  no tener que ir a un hospital y p
 
 ![](https://github.com/miguel123-dp/EQUIPO-3_SAP_PPI2020/blob/master/Imagenes_c1-2/interesado%202.jpeg?raw=true)
 
+![](https://github.com/miguel123-dp/EQUIPO-3_SAP_PPI2020/blob/master/Imagenes_c1-2/interesado%203.jpeg?raw=true)
+
 
 
 
 ## Visión del Producto
 Enfermeria movil será una aplicativo de apoyo reconocido por su amparo en tiempos de pandemia al personal médico haciendo que   baje un poco la aglomeración en este lugar, haciendo que nuestro cliente mantenga en calma desde la comodidad de su casa, dándole algunos consejos consultados para poder tratar la enfermedad que esté tratando el individuo.
 
-![](https://github.com/miguel123-dp/EQUIPO-3_SAP_PPI2020/blob/master/WhatsApp%20Image%202020-06-23%20at%201.49.44%20PM.jpeg?raw=true)
+![](https://github.com/miguel123-dp/EQUIPO-3_SAP_PPI2020/blob/master/Imagenes_c1-2/vision%20e%20interasados.jpeg?raw=true)
 
 ## Validación con al menos 5 usuarios.
 
-![](https://github.com/miguel123-dp/EQUIPO-3_SAP_PPI2020/blob/master/WhatsApp%20Image%202020-07-06%20at%2012.18.17%20PM.jpeg?raw=true)
+![](https://github.com/miguel123-dp/EQUIPO-3_SAP_PPI2020/blob/master/Imagenes_c1-2/historia%20de%20usuario%201.jpeg?raw=true)
 
-
-![](https://github.com/miguel123-dp/EQUIPO-3_SAP_PPI2020/blob/master/WhatsApp%20Image%202020-07-06%20at%2012.19.07%20PM.jpeg?raw=true)
-
+![](https://github.com/miguel123-dp/EQUIPO-3_SAP_PPI2020/blob/master/Imagenes_c1-2/historia%20de%20usuario%202.jpeg?raw=true)
 
 
 
