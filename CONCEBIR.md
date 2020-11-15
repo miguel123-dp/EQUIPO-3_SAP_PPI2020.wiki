@@ -1,7 +1,7 @@
 ## Título del proyecto
 # ENFERMERIA MOVIL
 ##  Diagrama de Espina de Pescado
-![](https://github.com/miguel123-dp/EQUIPO-3_SAP_PPI2020/blob/master/WhatsApp%20Image%202020-06-16%20at%204.03.06%20PM.jpeg?raw=true)
+![](https://github.com/miguel123-dp/EQUIPO-3_SAP_PPI2020/blob/master/Imagenes_c1-2/diagrama%20pescado.jpeg?raw=true
 
 ## Declaración de la situación del problema
 Gracias a la pandemia que se está viviendo a nivel mundial muchos de los usuarios no han podido asistir a un hospital por miedo a algún contagio o simplemente porque no es algo muy grave lo que se esta padeciendo. El método es una aplicación de teléfono móvil para poder interactuar o comunicarse con un médico por este medio evitando salir de casa siendo vulnerable al contagio de algún virus,actualmente (covid-19). Se tiene la necesidad de aumentar el personal virtual para contestar a los usuarios que requieren de este servicio.
