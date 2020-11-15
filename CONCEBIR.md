@@ -12,6 +12,8 @@ Los interesados en la app la utilizaran  para  no tener que ir a un hospital y p
 
 ![](https://github.com/miguel123-dp/EQUIPO-3_SAP_PPI2020/blob/master/Imagenes_c1-2/interesado%201.jpeg?raw=true)
 
+![](https://github.com/miguel123-dp/EQUIPO-3_SAP_PPI2020/blob/master/Imagenes_c1-2/interesado%202.jpeg?raw=true)
+
 
 
 
