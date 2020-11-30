@@ -1,3 +1,0 @@
-# Modelo Relacional #
-
-# Modelo Entidad #
