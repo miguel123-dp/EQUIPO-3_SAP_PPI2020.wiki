@@ -27,8 +27,4 @@ https://marvelapp.com/prototype/f0icfb4/screen/72096377
 # VALIDACIÓN USUARIOS #
 ![](https://github.com/miguel123-dp/EQUIPO-3_SAP_PPI2020/blob/master/Imagenes_c1-2/validaci%C3%B3n%20de%20usuarios.jpeg?raw=true)
  
-# MODELO ENTIDAD #
-![](https://github.com/miguel123-dp/EQUIPO-3_SAP_PPI2020/blob/master/Imagenes_c1-2/modelo%20entidad.jpeg?raw=true)
 
-# MODELO RELACIONAL #
-![](https://github.com/miguel123-dp/EQUIPO-3_SAP_PPI2020/blob/master/Imagenes_c1-2/modelo%20relacional.jpeg?raw=true)
